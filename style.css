@@ -1,0 +1,54 @@
+*{
+  padding: auto;
+  margin: 10px;
+}
+body{
+    background-color: rgb(12, 130, 232);    
+}
+
+.navbar{
+  
+    background-color: antiquewhite;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+}
+#logo{
+    display: flex;
+    width: 150px;
+    height: 100px;
+    background-color: blue;
+}
+.navbar input{
+    height: 40px;
+    width: 800px;
+}
+.profile{
+    background-color: blanchedalmond;
+    height: 10px;
+    width: 10px;
+}
+br{
+    color: black;
+}
+#addselction{
+    background-color: rgb(33, 211, 152);
+    height: 200px;
+    
+}
+.grid-container {
+      display: grid;
+      /* Creates responsive columns that are at least 200px wide */
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px; /* Space between grid items */
+      padding: 16px;
+    }
+
+    .grid-item {
+      background-color: #f4f4f9;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+      font-family: sans-serif;
+    }   
