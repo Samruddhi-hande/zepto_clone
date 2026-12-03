@@ -1,0 +1,88 @@
+*{
+      
+}
+
+body{
+    margin: auto;
+    padding: auto;
+   background-color: whitesmoke;
+
+}
+#hero-section{
+    background-color: red;
+    height: 300px;
+    width: 90%;
+    align-items: center;
+    padding: 20px;
+    margin: 50px;
+    border-radius:20px ;
+    display: flex;
+}
+.hero-text{
+    padding: 20px;
+    margin: 20px;
+    
+   display: flex;
+   width: 50%;
+}
+.hero-text h1{
+    color: aliceblue;
+    font-size: 40px;
+    font-family:Georgia, 'Times New Roman', Times, serif    ;
+}
+.hero-text button{
+    background-color: orange;
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+    border-color:red;
+}
+.hero-text p{
+    color: aliceblue;
+}
+#navbar{
+  padding: auto;
+}
+
+#navitem ul {
+    display: flex;
+    gap: 30px;
+    font-size: large;
+}
+#category-section div{
+    margin: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+#items-product{
+  display: block;
+    height: 400px;
+    width: 300px;
+   padding: 20px;
+   margin: 20px;
+    justify-content: space-around;
+}
+#items-product div{
+    background-color: white;
+  
+}
+#items-product div img{
+     height: 300px;
+    width: 280px;
+    margin: 10px;
+    border-radius:20px ;
+}
+#items-product div .product-details{
+    padding: 10px;
+    
+}
+#items-product div .product-details button{
+    height: 50px;
+    width: 200px;
+    border-radius: 20px;
+    font-size: large;
+    background-color: orange;
+}
+/* handesamruddhi996_db_user
+bqvoxmpngDPl3TOg */
+
